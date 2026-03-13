@@ -104,8 +104,6 @@ python merge_crypto_data.py
 > 2. 以太坊：`ethtrader`, `ethereum`, `ethermining`
 > 3. 整体市场：`cryptocurrency`, `cryptomarkets`, `crypto_com`, `cryptocurrencytrading`, `loopringorg`, `binance`, `kucoin`, `coinbase`, `crypto_general`
 
----
-
 ## 6. 数据清洗
 
 执行：
